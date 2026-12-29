@@ -330,7 +330,7 @@ byte-identical to track3r-os after the o3os to o3sdk rename (checked 2026-10-30)
 
 So the kit work follows three rules:
 - **No ported file changes.** Every step adds new files or edits o3sdk's own.
-- **Diff before every edit.** Before editing any kit or simulator file, the engineer diffs it against `/home/anortes/Code/track3r-os`
+- **Diff before every edit.** Before editing any kit or simulator file, the engineer diffs it against `../track3r-os`
   after the rename. A file that is identical is not edited. A need that would touch one goes to the maintainer as a finding.
 - **Report, don't fix.** A defect found in ported code is reported, not fixed or worked around.
 

@@ -16,7 +16,7 @@ only for the specific points cited. Where an item is an inference and not someth
 **Flags.** Cost S (a day or less), M (a slice), L (several slices or an o3-sdk change). **P** = changes the project format.
 **H** = changes a habit the player has. **PLAN** = touches a slice already planned in TRACT-KNOBS-PLAN 10 to 12.
 
-Sim PNGs: `/tmp/claude-1000/-home-anortes-Code-o3-303/9cded33d-714c-4bd1-a280-d1e21e31535c/scratchpad/fable-sim/knobs/`
+Sim PNGs: `scratchpad/fable-sim/knobs/`
 
 ---
 
